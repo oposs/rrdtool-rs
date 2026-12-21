@@ -17,4 +17,10 @@ Status: early development. The API is not usable yet.
 The workspace also holds `rrdtool-sys`, raw bindings to the C `librrd`,
 used to compare results against the reference implementation.
 
+## Contributing
+
+Bug reports, questions and ideas are welcome as
+[issues](https://github.com/oposs/rrdtool-rs/issues). Code contributions are not accepted, and pull
+requests are closed automatically. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
 License: MIT.
