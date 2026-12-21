@@ -7,4 +7,7 @@ with the reference implementation. Applications should use `rrdtool`.
 
 Status: early development.
 
-License: GPL-2.0-or-later.
+The C `librrd` itself is GPL-2.0-or-later. A program that links it must
+meet the GPL terms; the `rrdtool` crate does not link it.
+
+License: Apache-2.0.
