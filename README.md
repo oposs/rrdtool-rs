@@ -17,4 +17,4 @@ Status: early development. The API is not usable yet.
 The workspace also holds `rrdtool-sys`, raw bindings to the C `librrd`,
 used to compare results against the reference implementation.
 
-License: Apache-2.0.
+License: MIT.
