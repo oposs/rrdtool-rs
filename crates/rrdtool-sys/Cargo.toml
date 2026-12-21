@@ -1,0 +1,12 @@
+[package]
+name = "rrdtool-sys"
+description = "Raw FFI bindings to the C librrd, used to check the native rrdtool crate against the reference implementation"
+readme = "README.md"
+keywords = ["rrdtool", "rrd", "ffi", "librrd"]
+categories = ["external-ffi-bindings"]
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]

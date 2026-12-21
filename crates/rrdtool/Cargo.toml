@@ -1,0 +1,12 @@
+[package]
+name = "rrdtool"
+description = "Native Rust implementation of RRDtool: round robin and perpetual time series, consolidation and an event log"
+readme = "README.md"
+keywords = ["rrdtool", "timeseries", "monitoring", "rrd", "metrics"]
+categories = ["database-implementations", "data-structures"]
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
