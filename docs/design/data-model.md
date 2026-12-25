@@ -157,7 +157,7 @@ reading between them, give one segment. It covers `(t1, t2]`.
 
 ```
 wrap(d) = d                   if d >= 0
-          d + 2^32            if d < 0 and d + 2^32 >= 0
+          d + 2^32            if d < 0 and d + 2^32 > 0
           d + 2^64            otherwise
 
 reset(v1, v2) = (v2 > 0 and v2 < v1) or (v2 < 0 and v2 > v1)
